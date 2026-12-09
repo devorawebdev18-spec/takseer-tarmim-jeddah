@@ -158,6 +158,7 @@ button{font-family:inherit}
 
 /* ---------- service cards ---------- */
 .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.cards .card:last-child:nth-child(odd){grid-column:1/-1}
 .card{
   background:#fff;border:1px solid #e4ded3;border-radius:var(--r);padding:26px 24px;
   transition:transform .18s,box-shadow .18s,border-color .18s;position:relative;overflow:hidden;
